@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login - SECE</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo-section">
+                <img src="sece logo.webp" alt="SECE Logo" class="logo">
+            </div>
+            <div class="header-text">
+                <h1>OFFICE OF THE CONTROLLER OF EXAMINATIONS</h1>
+                <p class="date">NOV 2025</p>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="login-container" id="loginContainer">
+            <h2>Student Login</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <input type="text" id="registerNo" placeholder="Register No" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="dob" placeholder="DoB (DD/MM/YYYY)" required>
+                </div>
+                <div class="button-group">
+                    <button type="submit" class="btn-show-result">
+                        <i class="fas fa-sign-in-alt"></i> Show Result
+                    </button>
+                    <button type="reset" class="btn-reset">
+                        <i class="fas fa-sync-alt"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <div class="result-container" id="resultContainer" style="display: none;">
+            <div class="result-header">
+                <h2>Examination Result</h2>
+                <button class="btn-back" id="backButton">
+                    <i class="fas fa-arrow-left"></i> Back to Login
+                </button>
+            </div>
+            <div class="result-content">
+                <img src="Viikas_result_image.jpeg" alt="Result" class="result-image">
+            </div>
+        </div>
+
+        <!-- Success Modal Overlay -->
+        <div class="modal-overlay" id="successModal" style="display: none;">
+            <div class="modal-content">
+                <h2 class="success-title">Login Success!</h2>
+                <p class="countdown-text">I will move in <span id="ms-count">1600</span> milliseconds.</p>
+                <div class="spinner-container">
+                    <div class="spinner"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>SECE ©2026 All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
